@@ -1,4 +1,4 @@
-import dekeku, { dekekuFunction as _dF } from "https://cdn.jsdelivr.net/gh/wahyuajismustofa/dekeku@1d884c20902def08c3e7af007a0abc52ebeea3f3/assets/js/dekeku.js";
+import dekeku, { dekekuFunction as _dF } from "./dekeku-standalone.js";
 
 export {dekeku};
 const fileName = "undangan";
